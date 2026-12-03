@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "streamlit-datacircle"
-version = "0.1.0"
+version = "0.1.1"
 description = "Datacircle's open API in Streamlit apps: find the best go-to-market (GTM) APIs"
 readme = "README.md"
 license = "MIT"

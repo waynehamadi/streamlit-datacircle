@@ -14,7 +14,7 @@ from urllib.parse import quote, urlencode
 import streamlit as st
 
 BASE_URL = "https://api.datacircle.dev/v1"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 USER_AGENT = f"streamlit-datacircle/{VERSION} (+https://datacircle.dev)"
 #: Seconds to wait for the API, the wait after a 429 too.
 TIMEOUT = 30.0
